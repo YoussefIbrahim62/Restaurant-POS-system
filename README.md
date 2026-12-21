@@ -42,7 +42,7 @@ An offline, single-user Windows Forms Point of Sale (POS) desktop application bu
 
 
 ## Demo Video
-[> Add your video link or embedded preview here.](https://drive.google.com/file/d/1EnKhfE9xJBPWONyQ31hyBSugalZoV67i/view?usp=drive_link)
+[video link](https://drive.google.com/file/d/1EnKhfE9xJBPWONyQ31hyBSugalZoV67i/view?usp=drive_link)
 
 ## Author
 - **Youssef Ibrahim Hassan** —  LinkedIn: (www.linkedin.com/in/youssef-ibrahim-hassan-23b9831ba)
