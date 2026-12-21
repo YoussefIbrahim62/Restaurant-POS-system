@@ -22,7 +22,7 @@ An offline, single-user Windows Forms Point of Sale (POS) desktop application bu
 - **Peak CPU:** ~11%
 
 ## Installation (Client Machine)
-1. Download the latest `Setup.exe` from **Releases**.
+1. Download the latest `Setup.exe` from **Releases** (https://github.com/YoussefIbrahim62/Restaurant-POS-system/releases).
 2. Run the installer (`Next` -> `Next` -> `Install`).
 3. Launch the app from the Desktop shortcut and complete initial activation/login.
 
